@@ -111,7 +111,10 @@ let paymentRequestDict: [String:Any] = [
     "mp_order_ID": "orderid123",
     "mp_currency": "MYR",
     "mp_country": "MY",
-    
+```
+Below are the optional fields, depending on your business preference you may add to the  var paymentDetails object for you to use.
+
+```
     // Optional, but required payment values. User input will be required when values not passed.
     "mp_channel": "multi", // Use 'multi' for all available channels option. For individual channel seletion, please refer to https://github.com/RazerMS/rms-mobile-xdk-examples/blob/master/channel_list.tsv.
     "mp_bill_description": "billdesc",
@@ -189,10 +192,13 @@ let paymentRequestDict: [String:Any] = [
     "mp_disabled_channels": ["credit"]   
 
     // Optional, allow to enable ApplePay Channel
-    "mp_ap_merchant_ID": "",     
-]
+    "mp_ap_merchant_ID": "",   
+
 ```
 
+For more descriptive explanation on each parameter fields, you can view the provided file below :
+
+[XDK parameters reference](https://github.com/Naloff67/Mobile-XDK-RazerMS_Flutter/files/14415257/XDK.parameters.reference.-.Sheet1.pdf)
 # Start the payment module
 
 ### Swift 
