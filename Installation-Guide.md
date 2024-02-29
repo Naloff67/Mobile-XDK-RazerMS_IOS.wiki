@@ -111,6 +111,7 @@ let paymentRequestDict: [String:Any] = [
     "mp_order_ID": "orderid123",
     "mp_currency": "MYR",
     "mp_country": "MY",
+]
 ```
 Below are the optional fields, depending on your business preference you may add to the  var paymentDetails object for you to use.
 
